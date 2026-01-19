@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tiktok-ads-mcp"
+name = "iflow-mcp_adsmcp_tiktok-ads-mcp"
 version = "0.1.0"
 description = "Model Context Protocol server for TikTok Ads API integration"
 readme = "README.md"
